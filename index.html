@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cyber Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Orbitron',sans-serif}
+body{height:100vh;overflow:hidden;background:black;color:white}
+
+/* Video Background */
+.video-bg{position:fixed;inset:0;z-index:-3;overflow:hidden}
+.video-bg video{width:100vw;height:100vh;object-fit:cover;filter:brightness(.3) contrast(1.05)}
+
+/* Background glow */
+.background{position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at center,rgba(255,0,0,.18),black 70%)}
+
+/* Noise */
+.noise{position:fixed;inset:0;opacity:.06;z-index:-1;background:url("https://grainy-gradients.vercel.app/noise.svg")}
+
+/* Card */
+.container{background:rgba(0,0,0,.78);width:90%;max-width:900px;margin:auto;margin-top:5%;padding:40px;border-radius:16px;border:1px solid rgba(255,0,0,.2);box-shadow:0 0 12px rgba(255,0,0,.4),0 0 40px rgba(255,0,0,.1);text-align:center}
+
+/* Header */
+.header{display:flex;flex-direction:column;align-items:center;gap:12px}
+.header img{border:2px solid rgba(255, 0, 0, 0.493);border-radius:50%;width:130px}
+
+/* Title */
+h1{font-size:2.2em;color:red;letter-spacing:4px;text-shadow:0 0 12px rgba(255,0,0,.6)}
+.subtitle{color:#aaa;margin-top:8px}
+
+/* Skills */
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;justify-content:center}
+.skill{padding:8px 14px;border:1px solid rgba(255,0,0,.4);border-radius:10px;color:#ddd;transition:.2s;font-size:.9rem}
+.skill:hover{background:red;color:black;transform:translateY(-2px)}
+
+/* About */
+.about{margin-top:20px;font-size:.9rem;opacity:.85;line-height:1.6}
+
+/* Footer */
+.footer{margin-top:20px;font-size:.75em;color:#555;text-align:center}
+
+/* Mobile */
+@media (max-width:768px){
+.container{margin-top:10%;padding:25px}
+.header img{width:100px}
+h1{font-size:1.7em}
+.skill{font-size:.75rem}
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-bg">
+  <video autoplay muted loop playsinline>
+    <source src="mp4.mkv" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<div class="background"></div>
+<div class="noise"></div>
+
+<div class="container">
+
+<div class="header">
+<img src="773f8069-7968-4ea1-bcef-627ced17bee4.png">
+<h1>YASSIN</h1>
+</div>
+
+<p class="subtitle">Cyber & Cloud Pentester Learner</p>
+
+<div class="skills">
+<div class="skill">Rust</div><div class="skill">Golang</div><div class="skill">Bash</div><div class="skill">Cyber Security</div><div class="skill">Cloud Security</div><div class="skill">Pentesting</div><div class="skill">Linux</div><div class="skill">Networking</div>
+</div>
+
+<div class="about">
+I'm a cybersecurity and cloud pentesting learner with a strong interest in low-level programming and system security. Learning Rust and Golang for writing secure and efficient tools, Bash for automation, and cloud penetration testing techniques.
+</div>
+
+<div class="footer">© 2025 - Cyber Portfolio | Learning Journey</div>
+
+</div>
+
+</body>
+</html>
